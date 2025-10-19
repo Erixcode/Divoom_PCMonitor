@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Divoom PC Monitor
+Comment=Monitor PC hardware and send data to Divoom TimeGate devices
+Exec=python3 /home/erixploit/Desktop/divoom/divoom_monitor.py
+Icon=applications-system
+Terminal=false
+Categories=System;Monitor;Hardware;
+StartupNotify=true
+Keywords=divoom;monitor;hardware;temperature;gpu;cpu;

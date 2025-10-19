@@ -1,0 +1,17 @@
+[Unit]
+Description=Divoom PC Monitor Tool
+After=graphical-session.target
+Wants=graphical-session.target
+
+[Service]
+Type=simple
+User=%i
+Group=%i
+WorkingDirectory=/home/erixploit/Desktop/divoom
+ExecStart=/usr/bin/python3 /home/erixploit/Desktop/divoom/divoom_monitor.py
+Restart=on-failure
+RestartSec=5
+Environment=DISPLAY=:0
+
+[Install]
+WantedBy=graphical-session.target
